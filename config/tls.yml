@@ -13,4 +13,3 @@ tls:
         - CurveP521
         - CurveP384
       minVersion: VersionTLS12
-      preferServerCipherSuites: true
