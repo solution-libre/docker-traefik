@@ -1,4 +1,4 @@
-# Copyright (C) 2021-2025 Solution Libre
+# Copyright (C) 2021-2026 Solution Libre
 # 
 # This file is part of Traefik with Docker Compose.
 # 
@@ -23,7 +23,7 @@ networks:
 services:
   traefik:
     environment:
-      TRAEFIK_TRAEFIK_PROVIDERS_DOCKER: true
+      TRAEFIK_PROVIDERS_DOCKER: true
       TRAEFIK_PROVIDERS_DOCKER_EXPOSEDBYDEFAULT: false
       TRAEFIK_PROVIDERS_DOCKER_NETWORK: ${NETWORK_NAME:-web}
       TRAEFIK_PROVIDERS_FILE_DIRECTORY: /etc/traefik
