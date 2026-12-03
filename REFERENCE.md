@@ -25,7 +25,7 @@
 | HTTP_PORT                   | HTTP listen port                                | `80`                      | true    |
 | HTTPS_PORT                  | HTTPs listen port                               | `443`                     | true    |
 | NETWORK_NAME                | External network name                           | `web`                     | true    |
-| VERSION                     | Tag of the Docker image of Traefik              | `v3.6`                    | true    |
+| VERSION                     | Tag of the Docker image of Traefik              | `v3.7.20`                 | true    |
 
 ## Traefik Environment Variables
 
@@ -51,3 +51,5 @@ for the complete list.
 - HTTP security headers (HSTS, CSP, X-Frame-Options, etc.)
 - API disabled by default
 - Let's Encrypt certificates automatically renewed
+
+<!-- markdownlint-disable-file MD060 -->

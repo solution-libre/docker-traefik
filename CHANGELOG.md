@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- markdownlint-configure-file { "MD024": { "siblings_only": true } } -->
 
+## [3.3.0] - 2026-12-02
+
+### Added
+
+- Enable the X25519MLKEM768 hybrid TLS key exchange by default
+
+### Changed
+
+- Bump default version from v3.6 to v3.7.20. Read more: <https://doc.traefik.io/traefik/migrate/v3/>
+
 ## [3.2.1] - 2026-01-21
 
 ### Fixed
@@ -121,6 +131,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - [Docker Compose](https://docs.docker.com/compose/) setup for starting [Traefik](https://traefik.io/)
 [v1.6](https://doc.traefik.io/traefik/v1.6/) with [Let's Encrypt](https://letsencrypt.org/).
 
+[3.3.0]: https://usine.solution-libre.fr/docker/traefik/-/compare/v3.2.1...v3.3.0
 [3.2.1]: https://usine.solution-libre.fr/docker/traefik/-/compare/v3.2.0...v3.2.1
 [3.2.0]: https://usine.solution-libre.fr/docker/traefik/-/compare/v3.1.0...v3.2.0
 [3.1.0]: https://usine.solution-libre.fr/docker/traefik/-/compare/v3.0.0...v3.1.0
