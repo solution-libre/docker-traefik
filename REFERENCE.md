@@ -51,3 +51,5 @@ for the complete list.
 - HTTP security headers (HSTS, CSP, X-Frame-Options, etc.)
 - API disabled by default
 - Let's Encrypt certificates automatically renewed
+
+<!-- markdownlint-disable-file MD060 -->
