@@ -8,7 +8,7 @@ jobs:
     container:
       image: docker:latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Copy env file
         run: cp .env.traefik.dist .env.traefik
       - name: Check Docker Compose file syntax
@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: Checkout repository
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
     - name: Lint Markdown
       uses: DavidAnson/markdownlint-cli2-action@v19
       with:
